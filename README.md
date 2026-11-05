@@ -15,8 +15,7 @@
 ### 🧭 Tentang saya
 
 - 🎓 Mahasiswa **Teknik Informatika, Institut Teknologi Sumatera (ITERA)**
-- 🔬 Skripsi: **quantum-inspired finance** — menguji apa yang *benar-benar* bisa diprediksi di pasar
-- 📊 Temuan utama sejauh ini: **besar gerak (volatilitas) bisa diramal, arah tidak** — setelah biaya, lewat ribuan uji yang jujur (tanpa *look-ahead*)
+- 📊 Tertarik pada riset pasar: **volatilitas, manajemen risiko, dan backtest yang jujur** (tanpa *look-ahead*)
 - 🛠️ Suka membangun pipeline data otomatis dan alat bantu manajemen risiko
 
 ### 🚀 Proyek
